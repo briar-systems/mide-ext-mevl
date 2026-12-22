@@ -10,6 +10,8 @@ var LIMIT: num = 0x10
 kkk      . ttt . nnnn
 var ratio: num = 0.5
 kkk      . ttt . nnn
+var first: int = 1
+kkk      . ttt . n
 
 
 def shape as {
@@ -48,10 +50,10 @@ var all: []shape = [shape{name: "square", sides: 4}, shape{name: 'raw {text}', i
 kkk    . ..      . .     .    . ssssssss.      . n..      .    . ssssssssssss.   . cccc..
 for one in all do
 kkk     kk     kk
-    var found: any = text.find(one.name, "a")
+    var found: int = text.find(one.name, "a")
     kkk      . ttt .     .ffff.   .    . sss.
-    if found == nil and not one.in do
-    kk       .. ccc kkk kkk    .   kk
+    if found == 0 and not one.in do
+    kk       .. n kkk kkk    .   kk
         cnt
         kkk
     end

@@ -13,7 +13,7 @@ language.add(language.spec{
             "and", "as", "brk", "cnt", "def", "do", "end", "fail", "for", "fun", "if", "in", "is", "lock", "not", "or",
             "rec", "ret", "run", "this", "try", "use", "var",
         ],
-        types: ["any", "bool", "num", "str"],
+        types: ["any", "bool", "int", "num", "str"],
         constants: ["nil", "true", "false"],
         regions: [
             language.region{open: "#", class: "comment"},

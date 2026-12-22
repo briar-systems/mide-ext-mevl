@@ -4,6 +4,7 @@ use std.console
 
 var LIMIT: num = 0x10
 var ratio: num = 0.5
+var first: int = 1
 
 def shape as {
     name:  str
@@ -23,8 +24,8 @@ end
 
 var all: []shape = [shape{name: "square", sides: 4}, shape{name: 'raw {text}', in: true}]
 for one in all do
-    var found: any = text.find(one.name, "a")
-    if found == nil and not one.in do
+    var found: int = text.find(one.name, "a")
+    if found == 0 and not one.in do
         cnt
     end
     if one is shape do
